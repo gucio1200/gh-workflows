@@ -35,7 +35,7 @@ jobs:
     runs-on: ${{ inputs.runs-on || 'ubuntu-latest' }}
     steps:
       - name: Generate Token
-        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349 # v2.2.2
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         id: generate-token
         with:
           app-id: ${{ secrets.APP_ID }}
